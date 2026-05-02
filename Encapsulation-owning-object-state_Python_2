@@ -1,0 +1,11 @@
+#create class
+class BankAccount:
+    def __init__(self, starting_balance):
+        self._balance = starting_balance
+
+    def get_balance(self):
+        """returns current balance"""
+        return self._balance
+
+account1 = BankAccount(150)
+print(account1.get_balance())
